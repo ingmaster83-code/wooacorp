@@ -708,7 +708,7 @@ def page_about():
 <h2 class="group-title">📚 출처</h2><p class="lead">금융감독원 전자공시시스템(DART) 오픈API(opendart.fss.or.kr)가 제공하는 {ASOF} 정기보고서(사업보고서) 정보를 사용했습니다. 기업개황, 주요계정 재무정보(매출액·영업이익·당기순이익·자산·부채·자본), 직원 현황(직원 수·1인 평균급여액·평균 근속연수), 배당에 관한 사항(주당 현금배당금·수익률·성향), 최대주주 현황, 소액주주 현황, 타법인 출자 현황, 회계감사인의 명칭 및 감사의견, 감사용역 체결 현황(감사 보수·시간), 이사·감사 전체의 보수 현황을 반영했습니다.</p>
 <h2 class="group-title">🧮 계산 방법</h2><p class="lead">부채비율은 부채총계를 자본총계로 나눈 값, 영업이익률은 영업이익을 매출액으로 나눈 값입니다. 연결재무제표가 있는 기업은 연결, 없으면 별도 기준이며 금융업처럼 매출액이 없는 업종은 해당 항목이 비어 있을 수 있습니다. 업종은 DART 기업개황 업종코드의 앞 2자리(표준산업분류 중분류)로 묶었고 지역은 본사 주소의 시도 기준입니다.</p>
 <h2 class="group-title">⚠️ 한계</h2><p class="lead">사업보고서를 제출한 기업만 포함되며 모든 법인을 포함하지 않습니다. 정정공시, 분기·반기 실적, 기준일 이후의 변동은 반영되지 않습니다. 평균급여는 사업보고서에 공시된 값이며 직원 개인의 연봉과 다를 수 있습니다. 이 사이트는 투자 권유나 신용평가를 제공하지 않으며 의사결정 전에 DART 원문을 확인해야 합니다.</p>
-<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보나 정정·삭제 요청은 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요.</p>
+<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보나 정정·삭제 요청은 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요.</p>
 """
     write("/about/", layout("/about/", "데이터 설명 — 출처와 한계", "우아기업 데이터 출처(금융감독원 DART 오픈API 사업보고서)와 계산 방법, 한계를 공개합니다.", body, None, [("홈", "/"), ("데이터 설명", "/about/")]), "0.5")
 
@@ -719,7 +719,7 @@ def page_privacy():
 <h3>자동 수집 정보</h3><p class="lead">서비스 개선을 위해 Google Analytics로 방문자 수·페이지뷰 등 익명 통계를 수집하며, Google AdSense와 쿠팡 파트너스는 맞춤 광고를 위해 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>)</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
 <h3>공시 정보의 정정·삭제</h3><p class="lead">서비스에 게시된 기업 정보는 금융감독원 DART에 공시된 자료이며, 오류 정정이나 삭제 요청은 아래 연락처로 보내 주세요.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 26일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아기업 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
